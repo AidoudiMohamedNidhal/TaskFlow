@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{restBaseUrl}}/taches/{{taskId}}/sous-taches"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Tester le SOAP"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 201", () => pm.response.to.have.status(201));
+      pm.collectionVariables.set("subtaskId", pm.response.json().subtasks[0].id);
+    language: text/javascript
+order: 8000

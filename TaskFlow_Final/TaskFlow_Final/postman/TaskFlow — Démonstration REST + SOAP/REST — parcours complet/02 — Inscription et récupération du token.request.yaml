@@ -1,0 +1,27 @@
+$kind: http-request
+url: "{{restBaseUrl}}/auth/register"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Demo TaskFlow",
+      "email": "{{demoEmail}}",
+      "password": "TaskFlowDemo123!"
+    }
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: |-
+      pm.collectionVariables.set("demoEmail", "demo-" + Date.now() + "@taskflow.test");
+      pm.collectionVariables.set("dueDate", new Date(Date.now()+6*86400000).toISOString().slice(0,10));
+    language: text/javascript
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 201", () => pm.response.to.have.status(201));
+      pm.collectionVariables.set("token", pm.response.json().token);
+    language: text/javascript
+order: 2000

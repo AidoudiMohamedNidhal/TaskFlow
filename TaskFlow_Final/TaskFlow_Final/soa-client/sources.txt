@@ -1,0 +1,11 @@
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\CalculerProgression.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\CalculerProgressionResponse.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\JoursRestants.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\JoursRestantsResponse.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\NiveauUrgence.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\NiveauUrgenceResponse.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\ObjectFactory.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\package-info.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\PlanificationTache.java"
+"C:\Users\ahmed\Desktop\projet data amal\soa et cross\TaskFlow_Final\TaskFlow_Final\soa-client\src\generated\taskflow\PlanificationTacheService.java"
+Main.java

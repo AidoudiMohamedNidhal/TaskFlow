@@ -1,0 +1,27 @@
+$kind: http-request
+url: "{{restBaseUrl}}/taches"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Démontrer TaskFlow",
+      "description": "REST, SOAP et Flutter",
+      "priority": "HIGH",
+      "dueDate": "{{dueDate}}",
+      "categoryId": "{{categoryId}}"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 201", () => pm.response.to.have.status(201));
+      pm.collectionVariables.set("taskId", pm.response.json().id);
+      pm.test("Location présente", () => pm.expect(pm.response.headers.has("Location")).to.eql(true));
+    language: text/javascript
+order: 5000

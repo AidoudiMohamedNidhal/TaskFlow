@@ -1,0 +1,7 @@
+$kind: collection
+description: Lancer le dossier REST dans l’ordre, puis SOAP. Les données de démonstration sont créées par la collection. Aucun token réel exporté.
+variables:
+  restBaseUrl: http://localhost:8082
+  soapUrl: http://localhost:8090/taskflow-soap/PlanificationTacheService
+  token: ""
+  dueDate: 2030-01-01

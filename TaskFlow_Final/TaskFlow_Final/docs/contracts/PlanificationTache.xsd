@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.4.2 (UNKNOWN-17d59c9; 2018-09-26T15:16:30-0700) JAXWS-RI/2.3.1 JAXWS-API/2.3.1 JAXB-RI/2.3.1 JAXB-API/2.3.1 svn-revision#unknown. --><xs:schema xmlns:tns="https://taskflow.tn/soap" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="https://taskflow.tn/soap">
+
+<xs:element name="calculerProgression" type="tns:calculerProgression"/>
+
+<xs:element name="calculerProgressionResponse" type="tns:calculerProgressionResponse"/>
+
+<xs:element name="joursRestants" type="tns:joursRestants"/>
+
+<xs:element name="joursRestantsResponse" type="tns:joursRestantsResponse"/>
+
+<xs:element name="niveauUrgence" type="tns:niveauUrgence"/>
+
+<xs:element name="niveauUrgenceResponse" type="tns:niveauUrgenceResponse"/>
+
+<xs:complexType name="joursRestants">
+<xs:sequence>
+<xs:element name="dateEcheance" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="joursRestantsResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:long"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculerProgression">
+<xs:sequence>
+<xs:element name="totalSousTaches" type="xs:int"/>
+<xs:element name="sousTachesTerminees" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculerProgressionResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="niveauUrgence">
+<xs:sequence>
+<xs:element name="priorite" type="xs:string" minOccurs="0"/>
+<xs:element name="dateEcheance" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="niveauUrgenceResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>

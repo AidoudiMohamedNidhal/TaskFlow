@@ -1,0 +1,6 @@
+name: TaskFlow Local
+values:
+  - key: restBaseUrl
+    value: 'http://localhost:8082'
+  - key: soapUrl
+    value: 'http://localhost:8090/taskflow-soap/PlanificationTacheService'

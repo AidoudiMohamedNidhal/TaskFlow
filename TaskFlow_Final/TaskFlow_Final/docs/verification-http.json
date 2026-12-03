@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-29T16:44:45.936462",
+  "baseRestTest": "http://localhost:18082",
+  "checks": [
+    {
+      "test": "Santé publique",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Authentification obligatoire",
+      "status": 401,
+      "result": "PASS"
+    },
+    {
+      "test": "Inscription",
+      "status": 201,
+      "result": "PASS"
+    },
+    {
+      "test": "Email dupliqué",
+      "status": 409,
+      "result": "PASS"
+    },
+    {
+      "test": "Mot de passe incorrect",
+      "status": 401,
+      "result": "PASS"
+    },
+    {
+      "test": "Connexion",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Catégorie ajoutée",
+      "status": 201,
+      "result": "PASS"
+    },
+    {
+      "test": "Tâche créée",
+      "status": 201,
+      "result": "PASS"
+    },
+    {
+      "test": "Sous-tâche ajoutée",
+      "status": 201,
+      "result": "PASS"
+    },
+    {
+      "test": "Sous-tâche terminée",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Tâche modifiée",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Filtres combinés",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Statut invalide",
+      "status": 400,
+      "result": "PASS"
+    },
+    {
+      "test": "Priorité invalide",
+      "status": 400,
+      "result": "PASS"
+    },
+    {
+      "test": "Deuxième compte",
+      "status": 201,
+      "result": "PASS"
+    },
+    {
+      "test": "Isolation utilisateur GET",
+      "status": 404,
+      "result": "PASS"
+    },
+    {
+      "test": "Isolation utilisateur DELETE",
+      "status": 404,
+      "result": "PASS"
+    },
+    {
+      "test": "Isolation utilisateur PATCH",
+      "status": 404,
+      "result": "PASS"
+    },
+    {
+      "test": "Tâche terminée",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Tableau de bord",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Catégorie renommée",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Catégorie supprimée",
+      "status": 204,
+      "result": "PASS"
+    },
+    {
+      "test": "Tâche conservée",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "Sous-tâche supprimée",
+      "status": 204,
+      "result": "PASS"
+    },
+    {
+      "test": "Tâche supprimée",
+      "status": 204,
+      "result": "PASS"
+    },
+    {
+      "test": "Déconnexion",
+      "status": 204,
+      "result": "PASS"
+    },
+    {
+      "test": "Token révoqué",
+      "status": 401,
+      "result": "PASS"
+    },
+    {
+      "test": "Limite BCrypt UTF-8",
+      "status": 400,
+      "result": "PASS"
+    },
+    {
+      "test": "SOAP 01 — Progression 4 sur 10",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "SOAP 02 — Jours restants",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "SOAP 03 — Urgence HIGH",
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "test": "SOAP 04 — Date invalide : SOAP Fault",
+      "status": 500,
+      "result": "PASS"
+    }
+  ]
+}

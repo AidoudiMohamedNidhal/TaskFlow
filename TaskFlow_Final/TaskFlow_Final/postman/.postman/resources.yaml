@@ -1,0 +1,9 @@
+# Use this workspace to collaborate
+workspace:
+  id: 93abd05c-7fe1-4474-8a2a-6ba220ff8152
+
+localResources:
+  collections:
+    - ../TaskFlow — Démonstration REST + SOAP
+  environments:
+    - ../TaskFlow Local.environment.yaml

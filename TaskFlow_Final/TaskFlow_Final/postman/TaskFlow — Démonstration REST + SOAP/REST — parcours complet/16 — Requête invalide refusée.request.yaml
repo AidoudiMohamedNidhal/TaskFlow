@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{restBaseUrl}}/taches?statut=INVALID"
+method: GET
+headers:
+  Content-Type: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: pm.test("HTTP 400", () => pm.response.to.have.status(400));
+    language: text/javascript
+order: 16000
